@@ -19,3 +19,4 @@ outputs/results/*
 !outputs/results/*.json
 src/models/qwen_mhia_lora/
 .git_old/
+lora/lora_data/imgs/
