@@ -1,0 +1,18 @@
+{
+  "seed": 1,
+  "best_epoch": 22,
+  "best_val_iou": 0.6866,
+  "test_full": {
+    "iou": 0.7519,
+    "f1": 0.8584,
+    "precision": 0.8178,
+    "recall": 0.9032
+  },
+  "test_sar_only_all_optical_masked": {
+    "iou": 0.5039,
+    "f1": 0.6701,
+    "precision": 0.6296,
+    "recall": 0.7163
+  },
+  "masked_channels": "3-19 (13 S2 bands + NDVI, NDWI, MNDWI, EVI)"
+}

@@ -1,0 +1,11 @@
+{
+  "model": "SegFormer-Landslide-22ch-ModalityDropout-Resumed",
+  "dropout_p": 0.3,
+  "test_iou_full": 0.516,
+  "test_f1_full": 0.6749,
+  "test_iou_sar": 0.4825,
+  "test_f1_sar": 0.6435,
+  "best_val_iou": 0.5014,
+  "best_epoch": 66,
+  "delta_conf_val": 0.0012
+}

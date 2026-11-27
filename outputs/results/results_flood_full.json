@@ -1,0 +1,10 @@
+{
+  "model": "SegFormer-B2",
+  "modality": "Full-22ch",
+  "dataset": "Sen1Floods11",
+  "test_iou": 0.7871,
+  "test_f1": 0.8809,
+  "test_precision": 0.8857,
+  "test_recall": 0.8761,
+  "best_val_iou": 0.7243
+}

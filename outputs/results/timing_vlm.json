@@ -1,0 +1,104 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "load_s": 12.3,
+  "n": 15,
+  "median_s": 12.7,
+  "min_s": 10.08,
+  "max_s": 17.27,
+  "median_new_tokens": 115,
+  "median_prompt_tokens": 338,
+  "tokens_per_s": 8.4,
+  "peak_gpu_mem_GB": 4.88,
+  "rows": [
+    {
+      "ctx": "flood",
+      "s": 13.09,
+      "new_tokens": 115,
+      "prompt_tokens": 336
+    },
+    {
+      "ctx": "flood",
+      "s": 11.74,
+      "new_tokens": 115,
+      "prompt_tokens": 336
+    },
+    {
+      "ctx": "flood",
+      "s": 15.96,
+      "new_tokens": 115,
+      "prompt_tokens": 336
+    },
+    {
+      "ctx": "flood",
+      "s": 13.86,
+      "new_tokens": 115,
+      "prompt_tokens": 336
+    },
+    {
+      "ctx": "flood",
+      "s": 12.65,
+      "new_tokens": 115,
+      "prompt_tokens": 336
+    },
+    {
+      "ctx": "landslide",
+      "s": 10.32,
+      "new_tokens": 96,
+      "prompt_tokens": 338
+    },
+    {
+      "ctx": "landslide",
+      "s": 10.08,
+      "new_tokens": 96,
+      "prompt_tokens": 338
+    },
+    {
+      "ctx": "landslide",
+      "s": 10.46,
+      "new_tokens": 96,
+      "prompt_tokens": 338
+    },
+    {
+      "ctx": "landslide",
+      "s": 11.99,
+      "new_tokens": 96,
+      "prompt_tokens": 338
+    },
+    {
+      "ctx": "landslide",
+      "s": 12.2,
+      "new_tokens": 96,
+      "prompt_tokens": 338
+    },
+    {
+      "ctx": "compound",
+      "s": 17.27,
+      "new_tokens": 118,
+      "prompt_tokens": 350
+    },
+    {
+      "ctx": "compound",
+      "s": 16.32,
+      "new_tokens": 118,
+      "prompt_tokens": 350
+    },
+    {
+      "ctx": "compound",
+      "s": 14.81,
+      "new_tokens": 118,
+      "prompt_tokens": 350
+    },
+    {
+      "ctx": "compound",
+      "s": 12.46,
+      "new_tokens": 118,
+      "prompt_tokens": 350
+    },
+    {
+      "ctx": "compound",
+      "s": 14.12,
+      "new_tokens": 118,
+      "prompt_tokens": 350
+    }
+  ]
+}

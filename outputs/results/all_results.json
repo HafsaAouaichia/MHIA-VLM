@@ -1,0 +1,72 @@
+{
+  "mhia_vlm_results": [
+    {
+      "name": "Flood-SAR",
+      "model": "SegFormer-B2",
+      "modality": "SAR-only 2ch",
+      "dataset": "Sen1Floods11",
+      "test_iou": 0.609,
+      "test_f1": 0.757,
+      "test_precision": 0.7513,
+      "test_recall": 0.7627
+    },
+    {
+      "name": "Flood-Full",
+      "model": "SegFormer-B2",
+      "modality": "Full 22ch S1+S2+indices",
+      "dataset": "Sen1Floods11",
+      "test_iou": 0.7871,
+      "test_f1": 0.8809,
+      "test_precision": 0.8857,
+      "test_recall": 0.8761
+    },
+    {
+      "name": "Landslide-14ch",
+      "model": "SegFormer-B2",
+      "modality": "14ch S2+slope+DEM",
+      "dataset": "Landslide4Sense",
+      "test_iou": 0.542,
+      "test_f1": 0.703,
+      "test_precision": 0.712,
+      "test_recall": 0.696
+    }
+  ],
+  "baselines_published": [
+    {
+      "name": "Chini thresholding",
+      "modality": "SAR-only",
+      "iou": 0.52
+    },
+    {
+      "name": "Nemni et al.",
+      "modality": "AI flood",
+      "iou": 0.58
+    },
+    {
+      "name": "Ghorbanzadeh et al. CNN",
+      "modality": "Landslide baseline",
+      "iou": 0.45
+    }
+  ],
+  "vlm_outputs": {
+    "sitreps_generated": 5,
+    "events": [
+      "Ghana",
+      "USA",
+      "India",
+      "Paraguay",
+      "Sri-Lanka"
+    ],
+    "format": "GIS-ready JSON",
+    "fields": [
+      "hazard_type",
+      "confidence",
+      "severity",
+      "affected_area_pct",
+      "evidence",
+      "recommended_actions",
+      "uncertainty_flags",
+      "priority_score"
+    ]
+  }
+}

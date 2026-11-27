@@ -1,0 +1,89 @@
+{
+ "summary": {
+  "n": 135,
+  "base": {
+   "accepted": 0.9407407407407408,
+   "coverage": 0.8228395061728394,
+   "consistent": 0.8666666666666667,
+   "sentences_ok": 0.9703703703703703,
+   "verify_ok": 0.9925925925925926,
+   "faithful": 0.4740740740740741,
+   "good": 0.25925925925925924
+  },
+  "lora": {
+   "accepted": 0.9925925925925926,
+   "coverage": 0.9203703703703704,
+   "consistent": 0.9851851851851852,
+   "sentences_ok": 0.9925925925925926,
+   "verify_ok": 1.0,
+   "faithful": 1.0,
+   "good": 0.7185185185185186
+  },
+  "good_gain": 0.4592592592592593,
+  "good_gain_ci95": [
+   0.37037037037037035,
+   0.5481481481481482
+  ],
+  "by_kind": {
+   "compound": {
+    "base": 0.09523809523809523,
+    "lora": 0.14285714285714285
+   },
+   "flood": {
+    "base": 0.390625,
+    "lora": 0.8125
+   },
+   "landslide": {
+    "base": 0.20689655172413793,
+    "lora": 0.7241379310344828
+   },
+   "none": {
+    "base": 0.09523809523809523,
+    "lora": 1.0
+   }
+  },
+  "adopt": true
+ },
+ "examples": [
+  {
+   "base": "Emergency managers need to be prepared for a high-probability flash flood event in a large area, with a maximum probability of 0.707. The flood is expected to cover 190,200 pixels, or 19.02 km2, and is not identified as a specific flood zone. It is important for emergency managers to conduct field inspection to confirm the extent of the flood and assess the potential impact on the community.",
+   "lora": "A flash flood of high severity was detected over 190,200 pixels (19.02 km2), with a maximum detector probability of 0.707. The affected zone is not identified. These results are automatic and need confirmation by field inspection."
+  },
+  {
+   "base": "Emergency managers need to be prepared for a high-probability flash flood event in a large area, with a maximum probability of 0.796. The flood is estimated to cover 24.86 km2 and has 248,611 pixels. The flood zones are not identified, so field inspection is required to confirm the extent of the flood.",
+   "lora": "A flash flood of high severity was detected over 248,611 pixels (24.86 km2), with a maximum detector probability of 0.796. The affected zone is not identified. These results are automatic and need confirmation by field inspection."
+  },
+  {
+   "base": "Emergency managers need to be aware of a potential landslide in the El Harrouch and Daira El Milia areas, with a max probability of 0.635. The slope-stability factor of safety is assumed to be 1.68. It is recommended to conduct field inspection to confirm the landslide risk.",
+   "lora": "A landslide of low severity was detected over 117 pixels, with a maximum detector probability of 0.635. The affected zones are El Harrouch and Daira El Milia. These results are automatic and need confirmation by field inspection."
+  },
+  {
+   "base": "Emergency managers need to be aware of the compound hazard of landslides in Souk Ahras and Daira Azzaba, which have a max probability of 0.833. The flood depth is estimated to be 0.403 meters, and the slope-stability factor of safety is 0.86. These factors need to be confirmed through field inspection to ensure the safety of the area.",
+   "lora": "A compound hazard of moderate severity was detected over 3,176 pixels (0.32 km2), with a maximum detector probability of 0.793. The affected zones include Souk Ahras, Souk Ahras, and Daira Azzaba. The scenario flood depth for 50 mm/h over 1 h is 0.403 m and the factor of safety under assumed soil parameters is 0.86. These results are automatic and need confirmation by field inspection."
+  },
+  {
+   "base": "Emergency managers need to be aware of a moderate flash flood in the area, with a maximum probability of 0.876. The flood covers 30,564 pixels, which is 3.06 km2 in area. The flood zones are not identified, so field inspection is necessary to confirm the extent of the flood.",
+   "lora": "A flash flood of moderate severity was detected over 30,564 pixels (3.06 km2), with a maximum detector probability of 0.876. The affected zone is not identified. These results are automatic and need confirmation by field inspection."
+  },
+  {
+   "base": "Emergency managers need to be aware of the critical flood risk in the Chrea and Daira Boucheghouf areas, with a max probability of 0.764. Additionally, there is a high risk of landslides in the region, with a max probability of 0.81. It is essential to conduct field inspection to confirm these findings.",
+   "lora": "A compound hazard of critical severity was detected over 999,213 pixels (99.92 km2), with a maximum detector probability of 0.764. The affected zones include Chrea and Daira Boucheghouf. These results are automatic and need confirmation by field inspection."
+  },
+  {
+   "base": "Emergency managers need to be aware of a moderate landslide in the Amazon rainforest, with a maximum probability of 0.635. The landslide covers 14,068 pixels and has not been identified. The slope-stability factor of safety is assumed to be 3.92. Field inspection is needed to confirm the landslide's extent and stability.",
+   "lora": "A moderate severity landslide was detected over 14,068 pixels, with a maximum detector probability of 0.635. The affected zone is not identified. The slope-stability factor of safety under assumed soil parameters is 3.92. These results are automatic and need confirmation by field inspection."
+  },
+  {
+   "base": "Emergency managers need to be cautious about the potential for a landslide in the area, as the landslide has a high probability of occurring. The landslide is located in a forested area, and the results need confirmation by field inspection to ensure the safety of the area.",
+   "lora": "A landslide of low severity was detected over 1,111 pixels, with a maximum detector probability of 0.9. The affected zone is not identified. These results are automatic and need confirmation by field inspection."
+  },
+  {
+   "base": "Emergency managers need to be aware of a moderate flash flood in the area, with a maximum probability of 0.971. The flood covers 0.53 km2 and has 5,251 pixels. The flood zones are not identified, and field inspection is needed to confirm the extent of the flood.",
+   "lora": "A flash flood of moderate severity was detected over 5,251 pixels (0.53 km2), with a maximum detector probability of 0.971. The affected zone is not identified. These results are automatic and need confirmation by field inspection."
+  },
+  {
+   "base": "Emergency managers need to be cautious about flash floods in the study area, as there is no evidence of a flood or landslide. The results of the study window need to be confirmed through field inspection to ensure the safety of the community.",
+   "lora": "No flood or landslide was detected in the study window, so no action is triggered. The input data should be checked before drawing any conclusion. These results are automatic and need confirmation by field inspection."
+  }
+ ]
+}

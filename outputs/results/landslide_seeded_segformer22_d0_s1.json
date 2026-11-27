@@ -1,0 +1,26 @@
+{
+  "tag": "segformer22_d0",
+  "seed": 1,
+  "arch": "segformer",
+  "input_channels": 22,
+  "modality_dropout": 0.0,
+  "params_M": 27.41,
+  "best_epoch": 58,
+  "best_val_iou_batchmean": 0.5104,
+  "test_batchmean_iou": 0.4925,
+  "test_pooled_thr0_5": {
+    "iou": 0.5528,
+    "f1": 0.712,
+    "precision": 0.6469,
+    "recall": 0.7915
+  },
+  "test_pooled_thr0_35": {
+    "iou": 0.537,
+    "f1": 0.6988,
+    "precision": 0.6065,
+    "recall": 0.8242
+  },
+  "mean_epoch_s": 60.9,
+  "total_min": 79.5,
+  "split": "fixed seed 42 (3387/725/727)"
+}

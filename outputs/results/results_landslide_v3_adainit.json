@@ -1,0 +1,10 @@
+{
+  "model": "SegFormer-Landslide-22ch-V2",
+  "dropout_p": 0.3,
+  "test_iou_full": 0.4762,
+  "test_f1_full": 0.6341,
+  "test_iou_sar": 0.0049,
+  "test_f1_sar": 0.009,
+  "best_val_iou": 0.499,
+  "best_epoch": 60
+}

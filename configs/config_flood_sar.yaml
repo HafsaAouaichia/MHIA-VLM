@@ -1,0 +1,17 @@
+data:
+  dataset: Sen1Floods11
+  test: 89
+  train: 252
+  val: 89
+model:
+  name: SegFormer-B2
+  num_channels: 2
+  num_labels: 2
+  pretrain: nvidia/segformer-b2-finetuned-ade-512-512
+training:
+  batch_size: 8
+  epochs: 60
+  lr_backbone: 6.0e-06
+  lr_head: 6.0e-05
+  patience: 12
+  weight_decay: 0.01

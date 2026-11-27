@@ -1,0 +1,45 @@
+{
+  "Flood-SAR (2ch SAR only)": {
+    "test_iou": 0.609,
+    "test_f1": 0.757,
+    "channels": 2,
+    "modalities": [
+      "SAR"
+    ],
+    "dataset": "Sen1Floods11"
+  },
+  "Flood-Full (22ch S1+S2+terrain)": {
+    "test_iou": 0.787,
+    "test_f1": 0.881,
+    "channels": 22,
+    "modalities": [
+      "SAR",
+      "Optical",
+      "Indices",
+      "Terrain"
+    ],
+    "dataset": "Sen1Floods11"
+  },
+  "Landslide-S12 (22ch Sen12LS)": {
+    "test_iou": 0.007,
+    "test_f1": 0.013,
+    "channels": 22,
+    "modalities": [
+      "SAR",
+      "Optical",
+      "Terrain"
+    ],
+    "dataset": "Sen12Landslides"
+  },
+  "Landslide-L4S (22ch L4Sense)": {
+    "test_iou": 0.36,
+    "test_f1": 0.529,
+    "channels": 22,
+    "modalities": [
+      "SAR",
+      "Optical",
+      "Slope"
+    ],
+    "dataset": "Landslide4Sense"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "flood_in_domain_0_30km": {
+    "min": 0.8833316564559937,
+    "max": 1.2170122861862183,
+    "std": 0.01974208652973175
+  },
+  "flood_at_scene_coordinates": {
+    "Sidi Yahia (UTM31)": {
+      "h_max": 0.996518611907959,
+      "h_min": 0.996518611907959
+    },
+    "Alger (UTM31)": {
+      "h_max": 1.0025129318237305,
+      "h_min": 1.0025129318237305
+    },
+    "Souk Ahras (UTM32)": {
+      "h_max": 1.0009418725967407,
+      "h_min": 1.0009418725967407
+    },
+    "point fictif ancien defaut": {
+      "h_max": 0.996518611907959,
+      "h_min": 0.996518611907959
+    },
+    "Bolivie-like (0..1e7)": {
+      "h_max": 1.0009418725967407,
+      "h_min": 1.0009418725967407
+    }
+  },
+  "landslide_at_scene_coordinates": {
+    "Sidi Yahia (UTM31)": {
+      "FS": 1.2433557510375977,
+      "p_kpa": 2.5197715759277344
+    },
+    "Alger (UTM31)": {
+      "FS": 1.2433557510375977,
+      "p_kpa": 2.5197715759277344
+    },
+    "Souk Ahras (UTM32)": {
+      "FS": 1.2433557510375977,
+      "p_kpa": 2.5197715759277344
+    },
+    "point fictif ancien defaut": {
+      "FS": 1.2433557510375977,
+      "p_kpa": 2.5197715759277344
+    },
+    "Bolivie-like (0..1e7)": {
+      "FS": 1.279333472251892,
+      "p_kpa": 1.916544795036316
+    }
+  },
+  "landslide_vs_closed_form_pente_entrainement": {
+    "slope_median_deg": 6.672036647796631,
+    "FS_net_min": 1.2433557510375977,
+    "FS_net_max": 1.2433557510375977,
+    "FS_closed_min": 0.5,
+    "FS_closed_max": 3.0,
+    "spearman": NaN,
+    "mae": 1.298794291146762
+  },
+  "landslide_vs_closed_form_pente_reelle": {
+    "slope_median_deg": 0.6702053546905518,
+    "FS_net_min": 1.2433557510375977,
+    "FS_net_max": 1.2433557510375977,
+    "FS_closed_min": 0.5,
+    "FS_closed_max": 3.0,
+    "spearman": NaN,
+    "mae": 1.6149570238968856
+  }
+}

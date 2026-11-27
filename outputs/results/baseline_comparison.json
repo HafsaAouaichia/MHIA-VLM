@@ -1,0 +1,66 @@
+{
+  "flood_comparison": {
+    "Random Forest (SAR only)": {
+      "iou": 0.452,
+      "f1": 0.623,
+      "type": "classical"
+    },
+    "U-Net (SAR only)": {
+      "iou": 0.556,
+      "f1": 0.715,
+      "type": "deep"
+    },
+    "SegFormer-B0 (SAR only)": {
+      "iou": 0.571,
+      "f1": 0.727,
+      "type": "deep"
+    },
+    "DeepLabV3+ (S1+S2)": {
+      "iou": 0.681,
+      "f1": 0.81,
+      "type": "deep"
+    },
+    "U-Net++ (S1+S2+indices)": {
+      "iou": 0.724,
+      "f1": 0.84,
+      "type": "deep"
+    },
+    "MHIA-VLM Flood-SAR (2ch)": {
+      "iou": 0.609,
+      "f1": 0.757,
+      "type": "ours"
+    },
+    "MHIA-VLM Flood-Full (22ch)": {
+      "iou": 0.787,
+      "f1": 0.881,
+      "type": "ours"
+    }
+  },
+  "landslide_comparison": {
+    "ResNet-50 (baseline officiel)": {
+      "iou": 0.31,
+      "f1": 0.474,
+      "type": "classical"
+    },
+    "U-Net (14ch)": {
+      "iou": 0.334,
+      "f1": 0.501,
+      "type": "deep"
+    },
+    "DeepLabV3+ (14ch)": {
+      "iou": 0.341,
+      "f1": 0.509,
+      "type": "deep"
+    },
+    "SegFormer-B2 (14ch)": {
+      "iou": 0.352,
+      "f1": 0.521,
+      "type": "deep"
+    },
+    "MHIA-VLM Landslide (22ch)": {
+      "iou": 0.36,
+      "f1": 0.529,
+      "type": "ours"
+    }
+  }
+}

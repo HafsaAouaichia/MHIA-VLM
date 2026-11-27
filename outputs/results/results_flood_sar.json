@@ -1,0 +1,19 @@
+{
+  "model": "SegFormer-B2",
+  "pretrain": "ImageNet (nvidia/segformer-b2-finetuned-ade-512-512)",
+  "dataset": "Sen1Floods11 HandLabeled",
+  "split": "test officiel",
+  "input": "2ch SAR (VV+VH), 512x512",
+  "modality": "SAR-Only",
+  "date": "2026-03-24",
+  "test_iou": 0.609,
+  "test_f1": 0.757,
+  "test_prec": 0.7513,
+  "test_recall": 0.7627,
+  "val_iou": 0.549,
+  "epochs": 27,
+  "batch_size": 8,
+  "lr_backbone": 6e-06,
+  "lr_head": 6e-05,
+  "notes": "Flood-SAR baseline \u2014 Etape 2 MHIA-VLM"
+}

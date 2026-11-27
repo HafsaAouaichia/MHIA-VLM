@@ -1,0 +1,20 @@
+{
+  "seed": 0,
+  "arch": "UNet",
+  "base": 32,
+  "params_M": 7.77,
+  "best_val_iou": 0.7274,
+  "test_full": {
+    "iou": 0.794,
+    "f1": 0.8852,
+    "precision": 0.8871,
+    "recall": 0.8833
+  },
+  "test_sar_only_all_optical_masked": {
+    "iou": 0.1088,
+    "f1": 0.1962,
+    "precision": 0.1088,
+    "recall": 0.9995
+  },
+  "total_min": 37.0
+}

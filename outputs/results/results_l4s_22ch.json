@@ -1,0 +1,19 @@
+{
+  "model": "SegFormer-B2",
+  "channels": 22,
+  "dataset": "Landslide4Sense",
+  "zero_channels": [
+    "delta_VV",
+    "delta_VH",
+    "delta_NDWI",
+    "delta_NDVI",
+    "delta_BSI",
+    "flow_acc",
+    "curvature"
+  ],
+  "test_iou": 0.3595,
+  "test_f1": 0.5288,
+  "test_precision": 0.533,
+  "test_recall": 0.5247,
+  "best_val_iou": 0.5175
+}

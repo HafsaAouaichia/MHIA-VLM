@@ -1,0 +1,10 @@
+{
+  "model": "SegFormer-B2",
+  "modality": "Full-22ch",
+  "dataset": "Sen12Landslides",
+  "test_iou": 0.0327,
+  "test_f1": 0.0633,
+  "test_precision": 0.0347,
+  "test_recall": 0.3629,
+  "best_val_iou": 0.0247
+}

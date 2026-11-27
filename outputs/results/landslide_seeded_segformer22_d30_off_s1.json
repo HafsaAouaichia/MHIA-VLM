@@ -1,0 +1,26 @@
+{
+  "tag": "segformer22_d30_off",
+  "seed": 1,
+  "arch": "segformer",
+  "input_channels": 22,
+  "modality_dropout": 0.3,
+  "params_M": 27.41,
+  "best_epoch": 12,
+  "best_val_iou_batchmean": 0.4069,
+  "test_batchmean_iou": 0.3731,
+  "test_pooled_thr0_5": {
+    "iou": 0.3908,
+    "f1": 0.562,
+    "precision": 0.4974,
+    "recall": 0.6458
+  },
+  "test_pooled_thr0_35": {
+    "iou": 0.3763,
+    "f1": 0.5469,
+    "precision": 0.4518,
+    "recall": 0.6926
+  },
+  "mean_epoch_s": 70.6,
+  "total_min": 37.9,
+  "split": "official L4S 3794/245/800"
+}

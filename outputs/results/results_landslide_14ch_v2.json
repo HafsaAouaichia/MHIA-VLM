@@ -1,0 +1,10 @@
+{
+  "model": "SegFormer-B2",
+  "modality": "Landslide-14ch-v2",
+  "dataset": "Landslide4Sense",
+  "test_iou": 0.5426,
+  "test_f1": 0.7035,
+  "test_precision": 0.7115,
+  "test_recall": 0.6957,
+  "best_val_iou": 0.5522
+}

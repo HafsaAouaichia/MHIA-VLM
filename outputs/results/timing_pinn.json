@@ -1,0 +1,9 @@
+{
+  "pinn_flood_params": 28611,
+  "pinn_land_params": 67076,
+  "pinn_flood_forward_ms": 0.74,
+  "pinn_land_forward_ms": 1.11,
+  "centroid_land_s": 0.13,
+  "centroid_sea_edt_s": 0.13,
+  "valid_dem_near_edt_s": 1.58
+}

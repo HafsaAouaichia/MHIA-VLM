@@ -1,0 +1,26 @@
+{
+  "tag": "segformer14_d0_off",
+  "seed": 1,
+  "arch": "segformer",
+  "input_channels": 14,
+  "modality_dropout": 0.0,
+  "params_M": 27.38,
+  "best_epoch": 32,
+  "best_val_iou_batchmean": 0.4218,
+  "test_batchmean_iou": 0.377,
+  "test_pooled_thr0_5": {
+    "iou": 0.4033,
+    "f1": 0.5748,
+    "precision": 0.5069,
+    "recall": 0.6635
+  },
+  "test_pooled_thr0_35": {
+    "iou": 0.3876,
+    "f1": 0.5587,
+    "precision": 0.4654,
+    "recall": 0.6988
+  },
+  "mean_epoch_s": 66.9,
+  "total_min": 58.2,
+  "split": "official L4S 3794/245/800"
+}

@@ -1,0 +1,11 @@
+{
+  "ece_flood": 0.0157,
+  "ece_landslide": 0.0126,
+  "modality_degradation": {
+    "full_22ch": 0.7871,
+    "no_sar": 0.6953,
+    "no_optical": 0.7465,
+    "no_indices": 0.3398,
+    "no_terrain": 0.7824
+  }
+}

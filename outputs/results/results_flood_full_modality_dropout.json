@@ -1,0 +1,13 @@
+{
+  "model": "SegFormer-B2",
+  "modality": "Full-22ch-with-modality-dropout",
+  "dataset": "Sen1Floods11",
+  "modality_dropout_p": 0.3,
+  "test_iou": 0.7472,
+  "test_f1": 0.8553,
+  "test_precision": 0.8258,
+  "test_recall": 0.887,
+  "best_val_iou": 0.6946,
+  "comparison_without_dropout": 0.787,
+  "improvement": -0.0398
+}

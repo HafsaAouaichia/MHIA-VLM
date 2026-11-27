@@ -1,0 +1,50 @@
+{
+  "MNDWI > 0 [fond]": {
+    "iou": 0.5618,
+    "f1": 0.7194,
+    "precision": 0.5804,
+    "recall": 0.946
+  },
+  "MNDWI seuil global train (0.15) [fond]": {
+    "iou": 0.7357,
+    "f1": 0.8477,
+    "precision": 0.8204,
+    "recall": 0.8769
+  },
+  "MNDWI > 0 [ignores]": {
+    "iou": 0.6504,
+    "f1": 0.7882,
+    "precision": 0.6755,
+    "recall": 0.946
+  },
+  "MNDWI seuil global train (0.15) [ignores]": {
+    "iou": 0.7732,
+    "f1": 0.8721,
+    "precision": 0.8674,
+    "recall": 0.8769
+  },
+  "NDWI > 0 [fond]": {
+    "iou": 0.7149,
+    "f1": 0.8338,
+    "precision": 0.8597,
+    "recall": 0.8093
+  },
+  "NDWI seuil global train (-0.05) [fond]": {
+    "iou": 0.5825,
+    "f1": 0.7362,
+    "precision": 0.6304,
+    "recall": 0.8846
+  },
+  "NDWI > 0 [ignores]": {
+    "iou": 0.7578,
+    "f1": 0.8622,
+    "precision": 0.9225,
+    "recall": 0.8093
+  },
+  "NDWI seuil global train (-0.05) [ignores]": {
+    "iou": 0.7759,
+    "f1": 0.8738,
+    "precision": 0.8634,
+    "recall": 0.8846
+  }
+}

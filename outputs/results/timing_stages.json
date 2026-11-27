@@ -1,0 +1,17 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "scene_px": [
+    4442,
+    3583
+  ],
+  "n_patches": 3672,
+  "load_512_patches_s": 0.209,
+  "landslide_detector_s": 17.7,
+  "landslide_ms_per_patch": 4.8,
+  "aggregation_s": 0.26,
+  "components_filter_3_sizes_s": 0.73,
+  "flood_s_per_512_tile": 0.04,
+  "flood_tiles_nonoverlap": 63,
+  "flood_scene_s_est_nonoverlap": 2.5,
+  "peak_gpu_mem_GB": 0.82
+}

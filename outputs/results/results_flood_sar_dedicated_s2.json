@@ -1,0 +1,11 @@
+{
+  "seed": 2,
+  "best_epoch": 12,
+  "best_val_iou": 0.5847,
+  "test_sar_only": {
+    "iou": 0.5104,
+    "f1": 0.6758,
+    "precision": 0.7285,
+    "recall": 0.6302
+  }
+}
