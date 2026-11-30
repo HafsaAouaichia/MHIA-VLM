@@ -361,7 +361,7 @@ def generate_pdf(
         ("Résolution spatiale",           "10 m · Stack 22 canaux"),
         ("Modèle flood",                  f"{MC.FLOOD_MODEL} · IoU test {MC.FLOOD_IOU_FULL:.3f} (entrée complète), {MC.FLOOD_IOU_SAR_ONLY:.3f} (SAR seul) · ECE {MC.FLOOD_ECE:.4f}"),
         ("Modèle landslide",              f"{MC.LANDSLIDE_MODEL} · IoU test {MC.LANDSLIDE_IOU_OFFICIAL:.3f} (partition officielle L4S) · ECE {MC.LANDSLIDE_ECE:.4f}"),
-        ("Occupation du sol",             "ESA WorldCover 10 m (statistiques d'exposition et arbitrage)"),
+        ("Occupation du sol",             "ESA WorldCover 10 m (statistiques d'exposition ; non disponible pour certaines scènes)"),
         ("Pixels inondés",                f"{fp_px:,} px · {fp_pct:.4f}% · {fp_km2} km²"),
         ("Pixels glissement",             f"{lp_px:,} px · {lp_pct:.4f}% · {lp_km2} km²"),
     ]))
@@ -392,7 +392,7 @@ def generate_pdf(
         "; les indicateurs PINN corroborent sans décider ; il n'a pas été évalué sur des événements de référence.", body_s))
     story.append(kv_table([
         ("Inondation confirmée",   "probabilité max. > 0,6 et plus de 1 000 pixels (glissement : probabilité max. > 0,6 et plus de 200 pixels)"),
-        ("Glissement confirmé",    "au moins 2 critères sur 3 : probabilité max. > 0,6 · plus de 200 pixels · FS < 1,5"),
+        ("Glissement confirmé",    "probabilité max. > 0,6 et plus de 200 pixels (FS < 1,5 : corroboration, sans effet sur la décision)"),
         ("Événement composé",      "inondation et glissement confirmés"),
         ("Résultat de cette analyse", ev_type),
     ]))

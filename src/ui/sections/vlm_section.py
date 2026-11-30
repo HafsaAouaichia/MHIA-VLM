@@ -19,7 +19,6 @@ from src.models.loaders  import get_qwen_ft, get_qwen_zs
 VLM_MODES = {
     "Local rules":          "fallback",
     "Qwen2-VL LoRA":       "opt_a",
-    "Q-Former + LLM":      "opt_b",
     "Qwen2-VL zero-shot":  "opt_c",
 }
 
@@ -90,9 +89,6 @@ def render_vlm_section():
                 res, _ = call_vlm(*get_qwen_ft(), stats, img_path, "Qwen2-VL LoRA")
             elif mode == "opt_c":
                 res, _ = call_vlm(*get_qwen_zs(), stats, img_path, "Qwen2-VL zero-shot", adapter=False)
-            elif mode == "opt_b":
-                res = fallback_vlm(stats)
-                res["vlm_mode"] = "Q-Former+LLM (fallback)"
             if res is None:
                 res = fallback_vlm(stats)
 

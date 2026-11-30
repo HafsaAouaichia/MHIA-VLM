@@ -33,6 +33,16 @@ def _named(zones):
     return [z for z in zones if not re.search(r"\d\s*°\s*[NSEW]", str(z))]
 
 
+def _zone_names(res):
+    return (_named(res.get("flood", {}).get("affected_zones", []))[:3]
+            + _named(res.get("landslide", {}).get("affected_zones", []))[:3])
+
+
+def _repeats(gen, names):
+    return any(gen.count(n) > 1 for n in names)
+
+
+
 def _facts(res, stats):
     """Faits transmis au modele : uniquement des valeurs calculees pour cette scene."""
     fl, ls = res.get("flood", {}), res.get("landslide", {})
@@ -42,10 +52,10 @@ def _facts(res, stats):
     if fl.get("detected") and et in ("flash_flood", "compound_hazard"):
         lines.append(f"Flood: {fl['flooded_pixels']:,} pixels, {stats.get('affected_area_km2', 0)} km2, "
                      f"max probability {fl['max_probability']}")
-        lines.append("Flood zones: " + (", ".join(_named(fl.get("affected_zones", []))[:3]) or "not identified"))
+        lines.append("Flood zones: " + ("; ".join(_named(fl.get("affected_zones", []))[:3]) or "not identified"))
     if ls.get("detected") and et in ("landslide", "compound_hazard"):
         lines.append(f"Landslide: {ls['landslide_pixels']:,} pixels, max probability {ls['max_probability']}")
-        lines.append("Landslide zones: " + (", ".join(_named(ls.get("affected_zones", []))[:3]) or "not identified"))
+        lines.append("Landslide zones: " + ("; ".join(_named(ls.get("affected_zones", []))[:3]) or "not identified"))
     if not fl.get("detected") and not ls.get("detected"):
         lines.append("No flood or landslide detected in the study window")
     else:
@@ -98,7 +108,8 @@ def call_vlm(model, proc, stats, img_path, label, adapter=True):
             out = model.generate(**inp, max_new_tokens=240, do_sample=False)
         elapsed = time.time() - t0
         gen = proc.decode(out[0][inp["input_ids"].shape[1]:], skip_special_tokens=True).strip()
-        ok = bool(gen) and "{" not in gen and _numbers(gen) <= _numbers(facts) and gen.rstrip().endswith((".", "!"))
+        ok = (bool(gen) and "{" not in gen and _numbers(gen) <= _numbers(facts)
+              and gen.rstrip().endswith((".", "!")) and not _repeats(gen, _zone_names(res)))
         res["narrative"] = gen if ok else _template_narrative(facts)
         res["narrative_source"] = "VLM" if ok else "template (VLM output rejected)"
         res["inference_time_s"] = round(elapsed, 2)
