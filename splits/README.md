@@ -7,3 +7,5 @@ stored in the order train, validation, test of the official competition partitio
 - `official`: competition partition, 3,794 / 245 / 800.
 
 Only training (head initialisation, sampling, augmentation) depends on the run seed; the split is fixed.
+
+The arrays are built from the public Landslide4Sense data by `data_prep/rebuild_l4s_patches_fixed.py`.
