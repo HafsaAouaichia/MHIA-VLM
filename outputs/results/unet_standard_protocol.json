@@ -1,0 +1,26 @@
+{
+  "test | U-Net | entree complete": {
+    "iou": 0.8165,
+    "f1": 0.899,
+    "precision": 0.9153,
+    "recall": 0.8833
+  },
+  "test | U-Net | canaux 3-19 a zero": {
+    "iou": 0.1251,
+    "f1": 0.2224,
+    "precision": 0.1251,
+    "recall": 0.9995
+  },
+  "bolivia | U-Net | entree complete": {
+    "iou": 0.8252,
+    "f1": 0.9043,
+    "precision": 0.9011,
+    "recall": 0.9075
+  },
+  "bolivia | U-Net | canaux 3-19 a zero": {
+    "iou": 0.1586,
+    "f1": 0.2738,
+    "precision": 0.1586,
+    "recall": 1.0
+  }
+}

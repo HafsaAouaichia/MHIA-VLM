@@ -98,7 +98,7 @@ def render_results_section():
 
     zones_to_display = [
         (pz1, fz, "🌊 Flood zones",
-         "SegFormer-B2 · IoU test 0.753", "#3b82f6", "No flood zones detected"),
+         "SegFormer-B2 · IoU test 0.772", "#3b82f6", "No flood zones detected"),
         (pz2, lz if show_ls_zones else [], "⛰️ Landslide zones",
          f"SegFormer-B2 · {ckpt_used}", "#f97316", "No landslide zones detected"),
     ]

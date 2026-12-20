@@ -397,11 +397,7 @@ def run_full_pipeline(flood_mask, landslide_mask, dem,
         landslide_fs=landslide_fs,
         flood_h_max=flood_h_max,
     )
-    print(f"\nCascade rule: override={cascade['override']} "
-          f"event_type={cascade['event_type']}")
-    if cascade["reason"]:
-        for r in cascade["reason"]:
-            print(f"  → {r}")
+    print("\nType d'evenement : decide par la regle de scene (pipeline_section._determine_event_type)")
 
     all_stats = {
         "slope_twi": {
@@ -420,13 +416,12 @@ def run_full_pipeline(flood_mask, landslide_mask, dem,
             "ambiguous_px":int(final_ambiguous.sum()),
             "flood_pct":   round(float(flood_final.mean() * 100), 4),
             "land_pct":    round(float(land_final.mean() * 100),  4),
-            "event_type":  cascade["event_type"],
+            "event_type":  None,
         }
     }
 
     print(f"\nFINAL:")
-    event_type = all_stats['final'].get('event_type') or "unknown"
-    print(f"  Event type : {event_type.upper()}")
+    print("  Event type : decide par la regle de scene")
     print(f"  Flood      : {all_stats['final']['flood_px']:,} px "
           f"({all_stats['final']['flood_pct']:.4f}%)")
     print(f"  Landslide  : {all_stats['final']['land_px']:,} px "

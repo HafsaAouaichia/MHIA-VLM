@@ -186,6 +186,23 @@ def _marine_mask_scene(dem_array, shape, threshold=5):
     return dem > threshold
 
 
+def _permanent_water_mask(cfg, shape):
+    """
+    Masque d'eau permanente (JRC Global Surface Water, saisonnalite = 12 mois), aligne sur la grille de la scene.
+    Le fichier est produit par src/data/make_jrc_water.py. Retourne None s'il n'existe pas.
+    """
+    path = os.path.join(os.path.dirname(cfg["geo_ref"]), "jrc_permanent_water.tif")
+    if not os.path.exists(path):
+        print(f"  Eau permanente : fichier absent ({path}), masque non applique")
+        return None
+    with rasterio.open(path) as s:
+        pw = s.read(1)
+    if pw.shape != tuple(shape):
+        from scipy.ndimage import zoom
+        pw = zoom(pw, (shape[0] / pw.shape[0], shape[1] / pw.shape[1]), order=0)
+    return pw > 0
+
+
 def _determine_event_type(flood_px, land_px, flood_prob_max, land_prob_max,
                            flood_h_max, landslide_fs, sz="flood"):
     """
@@ -340,6 +357,17 @@ def run_pipeline():
         st.session_state["flood_map"] = fmap
         st.session_state["flood_stats"] = fs
         
+        # Eau permanente exclue de l'inondation, avant la regle d'evenement
+        _pw = None if is_custom else _permanent_water_mask(cfg, prob.shape)
+        if _pw is not None:
+            n_pw = int(((prob > cfg["flood_thr"]) & _pw).sum())
+            prob[_pw] = 0
+            fmap = (prob > cfg["flood_thr"]).astype(np.uint8)
+            fs = get_flood_stats(fmap, prob)
+            st.session_state.update({"prob_map": prob, "flood_map": fmap, "flood_stats": fs,
+                                     "permanent_water_removed_px": n_pw})
+            print(f"  Eau permanente : {n_pw:,} pixels d'inondation retires (JRC, 12 mois)")
+
         pixels_terrestres = marine_mask.sum()
         pixels_supprimes = prob_original.size - pixels_terrestres
         print(f"  🌊 Masque marin appliqué: {pixels_terrestres:,} pixels terrestres conservés")

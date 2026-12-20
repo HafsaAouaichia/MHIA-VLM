@@ -1,0 +1,119 @@
+{
+  "best_segformer_flood_full.pt | aucun (modele complet)": {
+    "iou": 0.8,
+    "f1": 0.8889,
+    "precision": 0.902,
+    "recall": 0.8761,
+    "tp": 2248251,
+    "fp": 244220,
+    "fn": 317850
+  },
+  "best_segformer_flood_full.pt | SAR (0-2)": {
+    "iou": 0.7027,
+    "f1": 0.8254,
+    "precision": 0.8686,
+    "recall": 0.7862,
+    "tp": 2017502,
+    "fp": 305147,
+    "fn": 548599
+  },
+  "best_segformer_flood_full.pt | bandes optiques (3-15)": {
+    "iou": 0.1313,
+    "f1": 0.2321,
+    "precision": 0.9929,
+    "recall": 0.1314,
+    "tp": 337278,
+    "fp": 2404,
+    "fn": 2228823
+  },
+  "best_segformer_flood_full.pt | indices spectraux (16-19)": {
+    "iou": 0.7208,
+    "f1": 0.8377,
+    "precision": 0.8538,
+    "recall": 0.8223,
+    "tp": 2110017,
+    "fp": 361225,
+    "fn": 456084
+  },
+  "best_segformer_flood_full.pt | NDWI + MNDWI (17-18)": {
+    "iou": 0.7893,
+    "f1": 0.8822,
+    "precision": 0.9148,
+    "recall": 0.8519,
+    "tp": 2186103,
+    "fp": 203694,
+    "fn": 379998
+  },
+  "best_segformer_flood_full.pt | MNDWI + EVI (18-19)": {
+    "iou": 0.7929,
+    "f1": 0.8845,
+    "precision": 0.9063,
+    "recall": 0.8637,
+    "tp": 2216217,
+    "fp": 229076,
+    "fn": 349884
+  },
+  "best_segformer_flood_full.pt | canaux vides (20-21)": {
+    "iou": 0.8,
+    "f1": 0.8889,
+    "precision": 0.902,
+    "recall": 0.8761,
+    "tp": 2248251,
+    "fp": 244220,
+    "fn": 317850
+  },
+  "best_segformer_flood_dropout.pt | aucun masque": {
+    "iou": 0.7829,
+    "f1": 0.8782,
+    "precision": 0.8454,
+    "recall": 0.9138,
+    "tp": 2344789,
+    "fp": 428924,
+    "fn": 221312
+  },
+  "best_segformer_flood_dropout.pt | canaux 5-17": {
+    "iou": 0.7396,
+    "f1": 0.8503,
+    "precision": 0.8341,
+    "recall": 0.8672,
+    "tp": 2225200,
+    "fp": 442646,
+    "fn": 340901
+  },
+  "best_segformer_flood_dropout.pt | canaux 3-19": {
+    "iou": 0.4709,
+    "f1": 0.6403,
+    "precision": 0.8124,
+    "recall": 0.5284,
+    "tp": 1355829,
+    "fp": 313053,
+    "fn": 1210272
+  },
+  "best_segformer_flood_dropout.pt | canaux 5-19": {
+    "iou": 0.4552,
+    "f1": 0.6256,
+    "precision": 0.7703,
+    "recall": 0.5267,
+    "tp": 1351604,
+    "fp": 402954,
+    "fn": 1214497
+  },
+  "best_segformer_flood_dropout.pt | canaux 3-4 (B1, B2)": {
+    "iou": 0.7912,
+    "f1": 0.8834,
+    "precision": 0.853,
+    "recall": 0.9161,
+    "tp": 2350718,
+    "fp": 405069,
+    "fn": 215383
+  },
+  "best_segformer_flood_dropout.pt | canaux 18-19 (MNDWI, EVI)": {
+    "iou": 0.7729,
+    "f1": 0.8719,
+    "precision": 0.8475,
+    "recall": 0.8978,
+    "tp": 2303838,
+    "fp": 414710,
+    "fn": 262263
+  }
+}
